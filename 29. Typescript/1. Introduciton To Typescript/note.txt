@@ -1,0 +1,19 @@
+use node --experimental-strip-types fileName  to run the files
+
+content
+1. intro.ts 
+2. interface
+3. function
+4. Date
+5. enum
+6. interface
+7. typinferring.ts 
+8. type vs interfaces
+9. writingComplexNumber.ts
+10. simpleExample.ts
+11. class.ts
+12. complexNumberclass.ts 
+13. linearSearch.ts
+14. linkedlist
+15. genericStack
+16. genericInterface.ts
